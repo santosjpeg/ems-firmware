@@ -1,4 +1,5 @@
 /*
+ * @brief Start routine for the firmware; startup tasks + initializing main routine
  * Copyright (c) 2021, Texas Instruments Incorporated
  * All rights reserved.
  *
@@ -28,19 +29,18 @@
  * WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR
  * OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
  * EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ *
+ * @author Aaron Santos
+ * @date 03-12-2026
  */
 
-// STD. + TI LIBS //
 #include "ti_msp_dl_config.h"
-
-// Local Project Headers //
 #include "app.h"
-
-
 
 int main(void)
 {
-    //SYSCFG_DL_init();
+    //SYSCFG_DL_init();         // TI API Initialization
+    app_init();
 
     while (1) {
     }
